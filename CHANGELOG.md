@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.4
+
+- `b78:flos-taccia` redrawn: tilted glass bowl with its rim, chrome collar, fluted column and disc foot
+
 ## 1.8.3
 
 - `b78:flos-snoopy`: back to the flatter dome, closer to the real lamp
