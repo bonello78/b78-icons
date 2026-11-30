@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1
+
+- `b78:lampe-de-marseille`: the two cones now share one tilted axis, joined at the neck, as on the real lamp
+
 ## 1.6.0
 
 - New icon: `b78:artemide-tolomeo`, the Artemide Tolomeo with its tension cables and round base
