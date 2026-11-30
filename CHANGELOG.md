@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.0
+
+- New icon: `b78:artemide-tolomeo`, the Artemide Tolomeo with its tension cables and round base
+
 ## 1.5.0
 
 - New icon: `b78:lampe-de-marseille`, Le Corbusier's wall lamp with the swing arm and double cone
