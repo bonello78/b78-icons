@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.1
+
+- New project logo: a generic bulb instead of a manufacturer's lamp
+- README: note on trademarks and designs, with removal on request
+
 ## 1.9.0
 
 - First design objects beyond lamps: `b78:kartell-masters` (three-quarter view, traced from a photo), `b78:alessi-juicy-salif`, `b78:bialetti-moka-express`

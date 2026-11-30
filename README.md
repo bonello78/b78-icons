@@ -100,6 +100,10 @@ npm run build
 
 `npm run build` writes `b78-icons.js`. `python3 tools/brand.py` (needs `cairosvg`) rebuilds the logo, the showcase and the social preview in `docs/`.
 
+## Trademarks and designs
+
+These are simplified drawings made to recognise a device in Home Assistant. They are not official artwork and the project has no link with any of the manufacturers or designers named here. Product and brand names belong to their owners and are used only to say what each icon shows. If you hold the rights to one of these objects and want its icon changed or removed, open an issue and it will be done.
+
 ## License
 
 MIT
