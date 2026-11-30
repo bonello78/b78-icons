@@ -47,6 +47,7 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 |---|---|---|
 | <img src="icons/kartell-toobe.svg" width="32"> | `b78:kartell-toobe` | Kartell Toobe floor lamp |
 | <img src="icons/kartell-fly.svg" width="32"> | `b78:kartell-fly` | Kartell FL/Y pendant |
+| <img src="icons/kartell-bourgie.svg" width="32"> | `b78:kartell-bourgie` | Kartell Bourgie table lamp |
 | <img src="icons/ikea-ps-2026.svg" width="32"> | `b78:ikea-ps-2026` | IKEA PS 2026 floor lamp |
 | <img src="icons/ikea-rolfstorp.svg" width="32"> | `b78:ikea-rolfstorp` | IKEA ROLFSTORP under-cabinet light |
 | <img src="icons/recessed-spotlights.svg" width="32"> | `b78:recessed-spotlights` | Recessed ceiling spotlights |

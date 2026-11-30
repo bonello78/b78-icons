@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- New icon: `b78:kartell-bourgie`, the Kartell Bourgie table lamp
+
 ## 1.0.0
 
 First public release, with eight icons:
