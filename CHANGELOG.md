@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.6
+
+- `b78:artemide-eclisse` redrawn: sphere with the crescent opening on a domed base with a dark rim
+
 ## 1.8.5
 
 - `b78:fontanaarte-fontana` redrawn: tall conical shade over the round glass base and its metal foot
