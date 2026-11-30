@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.1
+
+- `b78:artemide-nesso` redrawn: smooth mushroom cap with the rolled edge and the ring on top, short stem on a round foot
+
 ## 1.8.0
 
 Fifteen design classics, so the set covers the best-known Italian and European lamps:
