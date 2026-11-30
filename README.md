@@ -60,6 +60,21 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="icons/lampe-de-marseille.svg" width="32"> | `b78:lampe-de-marseille` | Le Corbusier's Lampe de Marseille wall lamp |
 | <img src="icons/artemide-tolomeo.svg" width="32"> | `b78:artemide-tolomeo` | Artemide Tolomeo desk lamp |
 | <img src="icons/martinelli-pipistrello.svg" width="32"> | `b78:martinelli-pipistrello` | Martinelli Luce Pipistrello by Gae Aulenti |
+| <img src="icons/artemide-eclisse.svg" width="32"> | `b78:artemide-eclisse` | Artemide Eclisse by Vico Magistretti |
+| <img src="icons/oluce-atollo.svg" width="32"> | `b78:oluce-atollo` | Oluce Atollo by Vico Magistretti |
+| <img src="icons/flos-toio.svg" width="32"> | `b78:flos-toio` | Flos Toio by Achille and Pier Giacomo Castiglioni |
+| <img src="icons/pallucco-fortuny.svg" width="32"> | `b78:pallucco-fortuny` | Pallucco Fortuny by Mariano Fortuny |
+| <img src="icons/artemide-nesso.svg" width="32"> | `b78:artemide-nesso` | Artemide Nesso by Giancarlo Mattioli |
+| <img src="icons/louis-poulsen-ph-artichoke.svg" width="32"> | `b78:louis-poulsen-ph-artichoke` | Louis Poulsen PH Artichoke by Poul Henningsen |
+| <img src="icons/ingo-maurer-zettelz.svg" width="32"> | `b78:ingo-maurer-zettelz` | Ingo Maurer Zettel'z |
+| <img src="icons/fontanaarte-fontana.svg" width="32"> | `b78:fontanaarte-fontana` | FontanaArte Fontana by Max Ingrand |
+| <img src="icons/artemide-tizio.svg" width="32"> | `b78:artemide-tizio` | Artemide Tizio by Richard Sapper |
+| <img src="icons/flos-snoopy.svg" width="32"> | `b78:flos-snoopy` | Flos Snoopy by Achille and Pier Giacomo Castiglioni |
+| <img src="icons/flos-taccia.svg" width="32"> | `b78:flos-taccia` | Flos Taccia by Achille and Pier Giacomo Castiglioni |
+| <img src="icons/flos-mayday.svg" width="32"> | `b78:flos-mayday` | Flos May Day by Konstantin Grcic |
+| <img src="icons/foscarini-caboche.svg" width="32"> | `b78:foscarini-caboche` | Foscarini Caboche |
+| <img src="icons/ingo-maurer-lucellino.svg" width="32"> | `b78:ingo-maurer-lucellino` | Ingo Maurer Lucellino |
+| <img src="icons/flos-265.svg" width="32"> | `b78:flos-265` | Flos 265 by Paolo Rizzatto |
 <!-- ICONS:END -->
 
 ## Request an icon

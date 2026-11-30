@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.8.0
+
+Fifteen design classics, so the set covers the best-known Italian and European lamps:
+
+- `b78:artemide-eclisse`, Artemide Eclisse by Vico Magistretti
+- `b78:oluce-atollo`, Oluce Atollo by Vico Magistretti
+- `b78:flos-toio`, Flos Toio by Achille and Pier Giacomo Castiglioni
+- `b78:pallucco-fortuny`, Pallucco Fortuny by Mariano Fortuny
+- `b78:artemide-nesso`, Artemide Nesso by Giancarlo Mattioli
+- `b78:louis-poulsen-ph-artichoke`, Louis Poulsen PH Artichoke by Poul Henningsen
+- `b78:ingo-maurer-zettelz`, Ingo Maurer Zettel'z
+- `b78:fontanaarte-fontana`, FontanaArte Fontana by Max Ingrand
+- `b78:artemide-tizio`, Artemide Tizio by Richard Sapper
+- `b78:flos-snoopy`, Flos Snoopy by Achille and Pier Giacomo Castiglioni
+- `b78:flos-taccia`, Flos Taccia by Achille and Pier Giacomo Castiglioni
+- `b78:flos-mayday`, Flos May Day by Konstantin Grcic
+- `b78:foscarini-caboche`, Foscarini Caboche
+- `b78:ingo-maurer-lucellino`, Ingo Maurer Lucellino
+- `b78:flos-265`, Flos 265 by Paolo Rizzatto
+
 ## 1.7.1
 
 - `b78:martinelli-pipistrello`: petal seams on the shade, slimmer conical base, shorter stem
