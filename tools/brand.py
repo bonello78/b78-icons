@@ -76,7 +76,7 @@ def main():
         write(name, svg, 1080, 256)
 
     # showcase: every icon on its own tile, with its name
-    cols, cell, gap = 4, 200, 24
+    cols, cell, gap = 5, 200, 32
     rows = -(-len(icons) // cols)
     w = cols * cell + (cols + 1) * gap
     h = rows * (cell + 44) + gap * 2
@@ -87,7 +87,7 @@ def main():
         parts.append(f'''
  <rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="36" fill="url(#bg)"/>
  <path transform="translate({x+28} {y+28}) scale({(cell-56)/24:.3f})" fill="{AMBER}" d="{d}"/>
- <text x="{x+cell/2}" y="{y+cell+30}" text-anchor="middle" font-family="Inter" font-weight="500" font-size="20" fill="{PAPER_SOFT}">b78:{name}</text>''')
+ <text x="{x+cell/2}" y="{y+cell+30}" text-anchor="middle" font-family="Inter" font-weight="500" font-size="{min(20, 330 / len("b78:" + name)):.1f}" fill="{PAPER_SOFT}">b78:{name}</text>''')
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}">{DEFS}\n <rect width="{w}" height="{h}" fill="#0b0f1a"/>{"".join(parts)}\n</svg>\n'
     write("showcase", svg, w, h)
 
