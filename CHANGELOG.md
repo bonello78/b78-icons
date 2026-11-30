@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.5
+
+- `b78:fontanaarte-fontana` redrawn: tall conical shade over the round glass base and its metal foot
+
 ## 1.8.4
 
 - `b78:flos-taccia` redrawn: tilted glass bowl with its rim, chrome collar, fluted column and disc foot
