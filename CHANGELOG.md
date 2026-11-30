@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.0
+
+- New icon: `b78:flos-arco`, the Flos Arco with its marble base
+
 ## 1.3.0
 
 - New icon: `b78:flos-parentesi`, the Flos Parentesi on its ceiling-to-floor cable
