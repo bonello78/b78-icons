@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.10
+
+- `b78:pallucco-fortuny` redrawn: tilted dish reflector facing you, held by its yoke on a braced tripod
+
 ## 1.8.9
 
 - `b78:louis-poulsen-ph-artichoke` redrawn: top plate, then rows of blades sticking out sideways with drooping tips, widest near the top
