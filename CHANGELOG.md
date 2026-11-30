@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.0
+
+- New icon: `b78:martinelli-pipistrello`, Gae Aulenti's Pipistrello with the scalloped shade and telescopic stem
+
 ## 1.6.2
 
 - `b78:artemide-tolomeo`: the shade is now a cone with its opening facing you, like the real one

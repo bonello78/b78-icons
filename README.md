@@ -59,6 +59,7 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="icons/flos-arco.svg" width="32"> | `b78:flos-arco` | Flos Arco floor lamp |
 | <img src="icons/lampe-de-marseille.svg" width="32"> | `b78:lampe-de-marseille` | Le Corbusier's Lampe de Marseille wall lamp |
 | <img src="icons/artemide-tolomeo.svg" width="32"> | `b78:artemide-tolomeo` | Artemide Tolomeo desk lamp |
+| <img src="icons/martinelli-pipistrello.svg" width="32"> | `b78:martinelli-pipistrello` | Martinelli Luce Pipistrello by Gae Aulenti |
 <!-- ICONS:END -->
 
 ## Request an icon
