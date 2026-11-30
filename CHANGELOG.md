@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.7
+
+- `b78:flos-toio` redrawn: car headlight on the thin rod, U-shaped frame with the cable reel, transformer at the foot
+
 ## 1.8.6
 
 - `b78:artemide-eclisse` redrawn: sphere with the crescent opening on a domed base with a dark rim
