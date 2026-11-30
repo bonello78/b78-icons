@@ -33,6 +33,7 @@ The colour follows the entity state like any MDI icon. The full list is below an
 | Icon | Name |
 |---|---|
 | <img src="icons/kartell-toobe.svg" width="32"> | `b78:kartell-toobe` |
+| <img src="icons/kartell-fly.svg" width="32"> | `b78:kartell-fly` |
 <!-- ICONS:END -->
 
 ## Adding an icon
