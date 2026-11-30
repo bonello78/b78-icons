@@ -5,7 +5,7 @@
 First public release, with eight icons:
 
 - `b78:kartell-toobe`, `b78:kartell-fly`, `b78:ikea-ps-2026`, `b78:ikea-rolfstorp`
-- `b78:faretti-incasso`, `b78:faretto-esterno`, `b78:gradino-led`, `b78:terrario-luce`
+- `b78:recessed-spotlights`, `b78:outdoor-floodlight`, `b78:led-step-light`, `b78:terrarium-lamp`
 
 Also in this release:
 

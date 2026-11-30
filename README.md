@@ -49,13 +49,11 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="icons/kartell-fly.svg" width="32"> | `b78:kartell-fly` | Kartell FL/Y pendant |
 | <img src="icons/ikea-ps-2026.svg" width="32"> | `b78:ikea-ps-2026` | IKEA PS 2026 floor lamp |
 | <img src="icons/ikea-rolfstorp.svg" width="32"> | `b78:ikea-rolfstorp` | IKEA ROLFSTORP under-cabinet light |
-| <img src="icons/faretti-incasso.svg" width="32"> | `b78:faretti-incasso` | Recessed ceiling spotlights |
-| <img src="icons/faretto-esterno.svg" width="32"> | `b78:faretto-esterno` | Outdoor LED floodlight on a U bracket |
-| <img src="icons/gradino-led.svg" width="32"> | `b78:gradino-led` | LED strip along an outdoor step |
-| <img src="icons/terrario-luce.svg" width="32"> | `b78:terrario-luce` | Turtle tank with a gooseneck basking lamp |
+| <img src="icons/recessed-spotlights.svg" width="32"> | `b78:recessed-spotlights` | Recessed ceiling spotlights |
+| <img src="icons/outdoor-floodlight.svg" width="32"> | `b78:outdoor-floodlight` | Outdoor LED floodlight on a U bracket |
+| <img src="icons/led-step-light.svg" width="32"> | `b78:led-step-light` | LED strip along an outdoor step |
+| <img src="icons/terrarium-lamp.svg" width="32"> | `b78:terrarium-lamp` | Turtle tank with a gooseneck basking lamp |
 <!-- ICONS:END -->
-
-Names are in Italian where the object has no brand (faretto = spotlight, gradino = step, terrario = terrarium).
 
 ## Request an icon
 
