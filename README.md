@@ -75,6 +75,9 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="icons/foscarini-caboche.svg" width="32"> | `b78:foscarini-caboche` | Foscarini Caboche |
 | <img src="icons/ingo-maurer-lucellino.svg" width="32"> | `b78:ingo-maurer-lucellino` | Ingo Maurer Lucellino |
 | <img src="icons/flos-265.svg" width="32"> | `b78:flos-265` | Flos 265 by Paolo Rizzatto |
+| <img src="icons/kartell-masters.svg" width="32"> | `b78:kartell-masters` | Kartell Masters chair (Starck, Quitllet) |
+| <img src="icons/alessi-juicy-salif.svg" width="32"> | `b78:alessi-juicy-salif` | Alessi Juicy Salif citrus squeezer (Starck) |
+| <img src="icons/bialetti-moka-express.svg" width="32"> | `b78:bialetti-moka-express` | Bialetti Moka Express |
 <!-- ICONS:END -->
 
 ## Request an icon

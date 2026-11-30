@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.0
+
+- First design objects beyond lamps: `b78:kartell-masters` (three-quarter view, traced from a photo), `b78:alessi-juicy-salif`, `b78:bialetti-moka-express`
+
 ## 1.8.12
 
 - `b78:ingo-maurer-lucellino` redrawn: tilted bulb with two feathered wings, twisted wires down to the round flat base
