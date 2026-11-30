@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.1
+
+- `b78:martinelli-pipistrello`: petal seams on the shade, slimmer conical base, shorter stem
+
 ## 1.7.0
 
 - New icon: `b78:martinelli-pipistrello`, Gae Aulenti's Pipistrello with the scalloped shade and telescopic stem
