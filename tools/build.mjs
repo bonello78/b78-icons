@@ -1,6 +1,6 @@
 // Builds b78-icons.js from the SVG files in icons/.
 // Each SVG must use a 24x24 viewBox and contain one or more <path d="..."> elements.
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, basename, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -19,6 +19,14 @@ for (const file of readdirSync(iconsDir).filter((f) => f.endsWith(".svg")).sort(
   const paths = [...svg.matchAll(/\sd="([^"]+)"/g)].map((m) => m[1].trim());
   if (!paths.length) throw new Error(`${file}: no <path d="..."> found`);
   icons[name] = viewBox === "0 0 24 24" ? [paths.join(" ")] : [paths.join(" "), viewBox];
+}
+
+// Grey copies for the README: the plain icons are black and vanish on dark themes.
+const previewDir = join(root, "docs", "icons");
+mkdirSync(previewDir, { recursive: true });
+for (const [name, [path, viewBox]] of Object.entries(icons)) {
+  writeFileSync(join(previewDir, `${name}.svg`),
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox ?? "0 0 24 24"}"><path fill="#8b93a7" d="${path}"/></svg>\n`);
 }
 
 const out = `/* B78 Icons v${pkg.version} - https://github.com/bonello78/b78-icons

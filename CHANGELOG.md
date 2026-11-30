@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.2
+
+- README icon previews are grey, so they show on dark themes too (Marketplace, GitHub dark mode)
+
 ## 1.9.1
 
 - New project logo: a generic bulb instead of a manufacturer's lamp

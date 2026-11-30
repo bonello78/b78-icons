@@ -1,6 +1,6 @@
 {
   "name": "b78-icons",
-  "version": "1.9.1",
+  "version": "1.9.2",
   "description": "Home Assistant icons drawn from real photos, with the b78: prefix",
   "type": "module",
   "scripts": {

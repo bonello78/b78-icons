@@ -45,39 +45,39 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 <!-- ICONS:START -->
 | Icon | Name | Drawn from |
 |---|---|---|
-| <img src="icons/kartell-toobe.svg" width="32"> | `b78:kartell-toobe` | Kartell Toobe floor lamp |
-| <img src="icons/kartell-fly.svg" width="32"> | `b78:kartell-fly` | Kartell FL/Y pendant |
-| <img src="icons/kartell-bourgie.svg" width="32"> | `b78:kartell-bourgie` | Kartell Bourgie table lamp |
-| <img src="icons/ikea-ps-2026.svg" width="32"> | `b78:ikea-ps-2026` | IKEA PS 2026 floor lamp |
-| <img src="icons/ikea-rolfstorp.svg" width="32"> | `b78:ikea-rolfstorp` | IKEA ROLFSTORP under-cabinet light |
-| <img src="icons/recessed-spotlights.svg" width="32"> | `b78:recessed-spotlights` | Recessed ceiling spotlights |
-| <img src="icons/outdoor-floodlight.svg" width="32"> | `b78:outdoor-floodlight` | Outdoor LED floodlight on a U bracket |
-| <img src="icons/led-step-light.svg" width="32"> | `b78:led-step-light` | LED strip along an outdoor step |
-| <img src="icons/terrarium-lamp.svg" width="32"> | `b78:terrarium-lamp` | Turtle tank with a gooseneck basking lamp |
-| <img src="icons/bankers-lamp.svg" width="32"> | `b78:bankers-lamp` | Brass banker's lamp with a glass shade |
-| <img src="icons/flos-parentesi.svg" width="32"> | `b78:flos-parentesi` | Flos Parentesi floor-to-ceiling lamp |
-| <img src="icons/flos-arco.svg" width="32"> | `b78:flos-arco` | Flos Arco floor lamp |
-| <img src="icons/lampe-de-marseille.svg" width="32"> | `b78:lampe-de-marseille` | Le Corbusier's Lampe de Marseille wall lamp |
-| <img src="icons/artemide-tolomeo.svg" width="32"> | `b78:artemide-tolomeo` | Artemide Tolomeo desk lamp |
-| <img src="icons/martinelli-pipistrello.svg" width="32"> | `b78:martinelli-pipistrello` | Martinelli Luce Pipistrello by Gae Aulenti |
-| <img src="icons/artemide-eclisse.svg" width="32"> | `b78:artemide-eclisse` | Artemide Eclisse by Vico Magistretti |
-| <img src="icons/oluce-atollo.svg" width="32"> | `b78:oluce-atollo` | Oluce Atollo by Vico Magistretti |
-| <img src="icons/flos-toio.svg" width="32"> | `b78:flos-toio` | Flos Toio by Achille and Pier Giacomo Castiglioni |
-| <img src="icons/pallucco-fortuny.svg" width="32"> | `b78:pallucco-fortuny` | Pallucco Fortuny by Mariano Fortuny |
-| <img src="icons/artemide-nesso.svg" width="32"> | `b78:artemide-nesso` | Artemide Nesso by Giancarlo Mattioli |
-| <img src="icons/louis-poulsen-ph-artichoke.svg" width="32"> | `b78:louis-poulsen-ph-artichoke` | Louis Poulsen PH Artichoke by Poul Henningsen |
-| <img src="icons/ingo-maurer-zettelz.svg" width="32"> | `b78:ingo-maurer-zettelz` | Ingo Maurer Zettel'z |
-| <img src="icons/fontanaarte-fontana.svg" width="32"> | `b78:fontanaarte-fontana` | FontanaArte Fontana by Max Ingrand |
-| <img src="icons/artemide-tizio.svg" width="32"> | `b78:artemide-tizio` | Artemide Tizio by Richard Sapper |
-| <img src="icons/flos-snoopy.svg" width="32"> | `b78:flos-snoopy` | Flos Snoopy by Achille and Pier Giacomo Castiglioni |
-| <img src="icons/flos-taccia.svg" width="32"> | `b78:flos-taccia` | Flos Taccia by Achille and Pier Giacomo Castiglioni |
-| <img src="icons/flos-mayday.svg" width="32"> | `b78:flos-mayday` | Flos May Day by Konstantin Grcic |
-| <img src="icons/foscarini-caboche.svg" width="32"> | `b78:foscarini-caboche` | Foscarini Caboche |
-| <img src="icons/ingo-maurer-lucellino.svg" width="32"> | `b78:ingo-maurer-lucellino` | Ingo Maurer Lucellino |
-| <img src="icons/flos-265.svg" width="32"> | `b78:flos-265` | Flos 265 by Paolo Rizzatto |
-| <img src="icons/kartell-masters.svg" width="32"> | `b78:kartell-masters` | Kartell Masters chair (Starck, Quitllet) |
-| <img src="icons/alessi-juicy-salif.svg" width="32"> | `b78:alessi-juicy-salif` | Alessi Juicy Salif citrus squeezer (Starck) |
-| <img src="icons/bialetti-moka-express.svg" width="32"> | `b78:bialetti-moka-express` | Bialetti Moka Express |
+| <img src="docs/icons/kartell-toobe.svg" width="32"> | `b78:kartell-toobe` | Kartell Toobe floor lamp |
+| <img src="docs/icons/kartell-fly.svg" width="32"> | `b78:kartell-fly` | Kartell FL/Y pendant |
+| <img src="docs/icons/kartell-bourgie.svg" width="32"> | `b78:kartell-bourgie` | Kartell Bourgie table lamp |
+| <img src="docs/icons/ikea-ps-2026.svg" width="32"> | `b78:ikea-ps-2026` | IKEA PS 2026 floor lamp |
+| <img src="docs/icons/ikea-rolfstorp.svg" width="32"> | `b78:ikea-rolfstorp` | IKEA ROLFSTORP under-cabinet light |
+| <img src="docs/icons/recessed-spotlights.svg" width="32"> | `b78:recessed-spotlights` | Recessed ceiling spotlights |
+| <img src="docs/icons/outdoor-floodlight.svg" width="32"> | `b78:outdoor-floodlight` | Outdoor LED floodlight on a U bracket |
+| <img src="docs/icons/led-step-light.svg" width="32"> | `b78:led-step-light` | LED strip along an outdoor step |
+| <img src="docs/icons/terrarium-lamp.svg" width="32"> | `b78:terrarium-lamp` | Turtle tank with a gooseneck basking lamp |
+| <img src="docs/icons/bankers-lamp.svg" width="32"> | `b78:bankers-lamp` | Brass banker's lamp with a glass shade |
+| <img src="docs/icons/flos-parentesi.svg" width="32"> | `b78:flos-parentesi` | Flos Parentesi floor-to-ceiling lamp |
+| <img src="docs/icons/flos-arco.svg" width="32"> | `b78:flos-arco` | Flos Arco floor lamp |
+| <img src="docs/icons/lampe-de-marseille.svg" width="32"> | `b78:lampe-de-marseille` | Le Corbusier's Lampe de Marseille wall lamp |
+| <img src="docs/icons/artemide-tolomeo.svg" width="32"> | `b78:artemide-tolomeo` | Artemide Tolomeo desk lamp |
+| <img src="docs/icons/martinelli-pipistrello.svg" width="32"> | `b78:martinelli-pipistrello` | Martinelli Luce Pipistrello by Gae Aulenti |
+| <img src="docs/icons/artemide-eclisse.svg" width="32"> | `b78:artemide-eclisse` | Artemide Eclisse by Vico Magistretti |
+| <img src="docs/icons/oluce-atollo.svg" width="32"> | `b78:oluce-atollo` | Oluce Atollo by Vico Magistretti |
+| <img src="docs/icons/flos-toio.svg" width="32"> | `b78:flos-toio` | Flos Toio by Achille and Pier Giacomo Castiglioni |
+| <img src="docs/icons/pallucco-fortuny.svg" width="32"> | `b78:pallucco-fortuny` | Pallucco Fortuny by Mariano Fortuny |
+| <img src="docs/icons/artemide-nesso.svg" width="32"> | `b78:artemide-nesso` | Artemide Nesso by Giancarlo Mattioli |
+| <img src="docs/icons/louis-poulsen-ph-artichoke.svg" width="32"> | `b78:louis-poulsen-ph-artichoke` | Louis Poulsen PH Artichoke by Poul Henningsen |
+| <img src="docs/icons/ingo-maurer-zettelz.svg" width="32"> | `b78:ingo-maurer-zettelz` | Ingo Maurer Zettel'z |
+| <img src="docs/icons/fontanaarte-fontana.svg" width="32"> | `b78:fontanaarte-fontana` | FontanaArte Fontana by Max Ingrand |
+| <img src="docs/icons/artemide-tizio.svg" width="32"> | `b78:artemide-tizio` | Artemide Tizio by Richard Sapper |
+| <img src="docs/icons/flos-snoopy.svg" width="32"> | `b78:flos-snoopy` | Flos Snoopy by Achille and Pier Giacomo Castiglioni |
+| <img src="docs/icons/flos-taccia.svg" width="32"> | `b78:flos-taccia` | Flos Taccia by Achille and Pier Giacomo Castiglioni |
+| <img src="docs/icons/flos-mayday.svg" width="32"> | `b78:flos-mayday` | Flos May Day by Konstantin Grcic |
+| <img src="docs/icons/foscarini-caboche.svg" width="32"> | `b78:foscarini-caboche` | Foscarini Caboche |
+| <img src="docs/icons/ingo-maurer-lucellino.svg" width="32"> | `b78:ingo-maurer-lucellino` | Ingo Maurer Lucellino |
+| <img src="docs/icons/flos-265.svg" width="32"> | `b78:flos-265` | Flos 265 by Paolo Rizzatto |
+| <img src="docs/icons/kartell-masters.svg" width="32"> | `b78:kartell-masters` | Kartell Masters chair (Starck, Quitllet) |
+| <img src="docs/icons/alessi-juicy-salif.svg" width="32"> | `b78:alessi-juicy-salif` | Alessi Juicy Salif citrus squeezer (Starck) |
+| <img src="docs/icons/bialetti-moka-express.svg" width="32"> | `b78:bialetti-moka-express` | Bialetti Moka Express |
 <!-- ICONS:END -->
 
 ## Request an icon
