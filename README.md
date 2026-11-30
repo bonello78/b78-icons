@@ -38,6 +38,7 @@ The colour follows the entity state like any MDI icon. The full list is below an
 | <img src="icons/terrario-luce.svg" width="32"> | `b78:terrario-luce` |
 | <img src="icons/faretto-esterno.svg" width="32"> | `b78:faretto-esterno` |
 | <img src="icons/ikea-rolfstorp.svg" width="32"> | `b78:ikea-rolfstorp` |
+| <img src="icons/faretti-incasso.svg" width="32"> | `b78:faretti-incasso` |
 <!-- ICONS:END -->
 
 ## Adding an icon
