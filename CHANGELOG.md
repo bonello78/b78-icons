@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0
+
+- New icon: `b78:flos-parentesi`, the Flos Parentesi on its ceiling-to-floor cable
+
 ## 1.2.0
 
 - New icon: `b78:bankers-lamp`, the classic brass banker's lamp with a glass shade and pull chain
