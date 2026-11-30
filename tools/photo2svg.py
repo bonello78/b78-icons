@@ -82,7 +82,7 @@ def main():
     a = ap.parse_args()
     d = trace(crop_square(load_mask(a.src, a.threshold, a.invert, a.blur)), a.min_area)
     with open(a.dst, "w") as fh:
-        fh.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill-rule="evenodd" d="{d}"/></svg>\n')
+        fh.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="{d}"/></svg>\n')
     print(f"{a.dst}: {len(d)} chars")
 
 

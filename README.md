@@ -34,11 +34,12 @@ The colour follows the entity state like any MDI icon. The full list is below an
 |---|---|
 | <img src="icons/kartell-toobe.svg" width="32"> | `b78:kartell-toobe` |
 | <img src="icons/kartell-fly.svg" width="32"> | `b78:kartell-fly` |
+| <img src="icons/ikea-ps-2026.svg" width="32"> | `b78:ikea-ps-2026` |
 <!-- ICONS:END -->
 
 ## Adding an icon
 
-Icons are single-colour SVGs on a 24×24 grid, one file per icon in `icons/`. The file name becomes the icon name (`icons/boiler.svg` → `b78:boiler`).
+Icons are single-colour SVGs on a 24×24 grid, one file per icon in `icons/`. Home Assistant fills paths with the nonzero rule, so holes must be drawn in the opposite direction to the outline around them. The file name becomes the icon name (`icons/boiler.svg` → `b78:boiler`).
 
 From a photo:
 
