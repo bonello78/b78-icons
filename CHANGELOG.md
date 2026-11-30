@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.0
+
+- New icon: `b78:lampe-de-marseille`, Le Corbusier's wall lamp with the swing arm and double cone
+
 ## 1.4.1
 
 - `b78:flos-arco`: the stem now rises from the back of the marble block, as on the real lamp

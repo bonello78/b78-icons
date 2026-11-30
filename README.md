@@ -57,6 +57,7 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="icons/bankers-lamp.svg" width="32"> | `b78:bankers-lamp` | Brass banker's lamp with a glass shade |
 | <img src="icons/flos-parentesi.svg" width="32"> | `b78:flos-parentesi` | Flos Parentesi floor-to-ceiling lamp |
 | <img src="icons/flos-arco.svg" width="32"> | `b78:flos-arco` | Flos Arco floor lamp |
+| <img src="icons/lampe-de-marseille.svg" width="32"> | `b78:lampe-de-marseille` | Le Corbusier's Lampe de Marseille wall lamp |
 <!-- ICONS:END -->
 
 ## Request an icon
