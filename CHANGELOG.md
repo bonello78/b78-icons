@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- `b78:flos-arco`: the stem now rises from the back of the marble block, as on the real lamp
+
 ## 1.4.0
 
 - New icon: `b78:flos-arco`, the Flos Arco with its marble base
