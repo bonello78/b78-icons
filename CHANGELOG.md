@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.11
+
+- `b78:ingo-maurer-zettelz` redrawn as the real lamp: a cloud of paper notes at different angles under a single cable
+
 ## 1.8.10
 
 - `b78:pallucco-fortuny` redrawn: tilted dish reflector facing you, held by its yoke on a braced tripod
