@@ -1,6 +1,6 @@
 {
   "name": "b78-icons",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Custom icon set for Home Assistant with the b78: prefix",
   "type": "module",
   "scripts": {
