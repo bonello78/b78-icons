@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.9
+
+- `b78:louis-poulsen-ph-artichoke` redrawn: top plate, then rows of blades sticking out sideways with drooping tips, widest near the top
+
 ## 1.8.8
 
 - `b78:foscarini-caboche` redrawn as the wide oval suspension: five rows of glass beads hung on two cables
