@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.2
+
+- `b78:artemide-tolomeo`: the shade is now a cone with its opening facing you, like the real one
+
 ## 1.6.1
 
 - `b78:lampe-de-marseille`: the two cones now share one tilted axis, joined at the neck, as on the real lamp
