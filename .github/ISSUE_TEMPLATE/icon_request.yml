@@ -1,0 +1,22 @@
+name: Icon request
+description: A lamp or device you'd like as a b78 icon
+title: "Icon: "
+labels: [icon request]
+body:
+  - type: textarea
+    id: photo
+    attributes:
+      label: Photo
+      description: Drag a photo of the device here. A product photo on a plain background works best.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Make and model
+      placeholder: e.g. Flos IC Lights T1
+  - type: textarea
+    id: use
+    attributes:
+      label: What the entity does
+      description: A light, a switch, a sensor? Anything that should stand out at 24 px.

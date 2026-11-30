@@ -1,14 +1,25 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.png">
+    <img src="docs/logo.png" alt="B78 Icons" height="96">
+  </picture>
+</p>
+
 # B78 Icons
 
-A custom icon set for Home Assistant, drawn from photos of the actual devices in my home. The icons use the `b78:` prefix and work anywhere you can pick an icon: entities, cards, dashboards.
+Icons for Home Assistant drawn from photos of the actual lamps and devices in my home. MDI and the usual icon packs have a generic floor lamp; I wanted my Kartell Toobe to look like a Toobe on the dashboard. Every icon here started from a photo and was redrawn by hand on the 24 px grid.
+
+They use the `b78:` prefix and work anywhere Home Assistant takes an icon: entities, cards, badges, the icon picker. Like MDI icons they are a single colour, so they follow the entity state.
+
+![B78 Icons](docs/showcase.png)
 
 ## Install
 
-### HACS
+### Marketplace / HACS
 
-1. HACS → three dots menu → **Custom repositories**
-2. Add `https://github.com/bonello78/b78-icons`, type **Dashboard**
-3. Install **B78 Icons** and reload the browser
+1. **Settings → Marketplace** (HACS on 2026.10 and older) → add `https://github.com/bonello78/b78-icons` as a custom repository of type **Dashboard**.
+2. Install **B78 Icons**. The dashboard resource is registered for you.
+3. Reload the browser. In the Companion app use **Settings → Companion app → Reset frontend cache**.
 
 ### Manual
 
@@ -22,29 +33,37 @@ type: module
 ## Usage
 
 ```yaml
-icon: b78:icon-name
+icon: b78:kartell-fly
 ```
 
-The colour follows the entity state like any MDI icon. The full list is below and in the icon picker.
+Or set it on the entity: **Settings → Entities → the entity → Icon**, then type `b78:` to see the list.
+
+If a card has its own `icon:` set, that one wins over the entity icon, so change it in the card too.
 
 ## Icons
 
 <!-- ICONS:START -->
-| Icon | Name |
-|---|---|
-| <img src="icons/kartell-toobe.svg" width="32"> | `b78:kartell-toobe` |
-| <img src="icons/kartell-fly.svg" width="32"> | `b78:kartell-fly` |
-| <img src="icons/ikea-ps-2026.svg" width="32"> | `b78:ikea-ps-2026` |
-| <img src="icons/terrario-luce.svg" width="32"> | `b78:terrario-luce` |
-| <img src="icons/faretto-esterno.svg" width="32"> | `b78:faretto-esterno` |
-| <img src="icons/ikea-rolfstorp.svg" width="32"> | `b78:ikea-rolfstorp` |
-| <img src="icons/faretti-incasso.svg" width="32"> | `b78:faretti-incasso` |
-| <img src="icons/gradino-led.svg" width="32"> | `b78:gradino-led` |
+| Icon | Name | Drawn from |
+|---|---|---|
+| <img src="icons/kartell-toobe.svg" width="32"> | `b78:kartell-toobe` | Kartell Toobe floor lamp |
+| <img src="icons/kartell-fly.svg" width="32"> | `b78:kartell-fly` | Kartell FL/Y pendant |
+| <img src="icons/ikea-ps-2026.svg" width="32"> | `b78:ikea-ps-2026` | IKEA PS 2026 floor lamp |
+| <img src="icons/ikea-rolfstorp.svg" width="32"> | `b78:ikea-rolfstorp` | IKEA ROLFSTORP under-cabinet light |
+| <img src="icons/faretti-incasso.svg" width="32"> | `b78:faretti-incasso` | Recessed ceiling spotlights |
+| <img src="icons/faretto-esterno.svg" width="32"> | `b78:faretto-esterno` | Outdoor LED floodlight on a U bracket |
+| <img src="icons/gradino-led.svg" width="32"> | `b78:gradino-led` | LED strip along an outdoor step |
+| <img src="icons/terrario-luce.svg" width="32"> | `b78:terrario-luce` | Turtle tank with a gooseneck basking lamp |
 <!-- ICONS:END -->
 
-## Adding an icon
+Names are in Italian where the object has no brand (faretto = spotlight, gradino = step, terrario = terrarium).
 
-Icons are single-colour SVGs on a 24×24 grid, one file per icon in `icons/`. Home Assistant fills paths with the nonzero rule, so holes must be drawn in the opposite direction to the outline around them. The file name becomes the icon name (`icons/boiler.svg` → `b78:boiler`).
+## Request an icon
+
+Open an [icon request](https://github.com/bonello78/b78-icons/issues/new?template=icon_request.yml) with a photo of the device. A product photo on a plain background works best. Say what the entity is for, so the icon reads right at 24 px.
+
+## Adding an icon yourself
+
+Icons are single-colour SVGs on a 24×24 grid, one file per icon in `icons/`. The file name becomes the icon name (`icons/boiler.svg` → `b78:boiler`). Home Assistant fills paths with the nonzero rule, so a hole has to be drawn in the opposite direction to the outline around it.
 
 From a photo:
 
@@ -54,7 +73,9 @@ python3 tools/photo2svg.py photos/boiler.jpg icons/boiler.svg
 npm run build
 ```
 
-`photo2svg.py` crops the subject, centres it with a 1px margin and traces it. If the result looks wrong, try `--threshold 0-255`, `--invert` for a light subject on a dark background, or a higher `--min-area` to drop specks. A PNG with a transparent background gives the cleanest result.
+`photo2svg.py` crops the subject, centres it with a 1 px margin and traces it. Try `--threshold 0-255` if the result looks wrong, `--invert` for a light subject on a dark background, or a higher `--min-area` to drop specks. A PNG with a transparent background gives the cleanest trace. Transparent or very detailed objects trace badly and are easier to draw by hand.
+
+`npm run build` writes `b78-icons.js`. `python3 tools/brand.py` (needs `cairosvg`) rebuilds the logo, the showcase and the social preview in `docs/`.
 
 ## License
 

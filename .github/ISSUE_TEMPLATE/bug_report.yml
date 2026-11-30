@@ -1,0 +1,22 @@
+name: Bug report
+description: An icon that does not show up or looks wrong
+labels: [bug]
+body:
+  - type: input
+    id: icon
+    attributes:
+      label: Icon name
+      placeholder: b78:kartell-fly
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: A screenshot helps. Say where you see it (entity settings, which card, Companion app or browser).
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Home Assistant version
