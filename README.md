@@ -1,0 +1,52 @@
+# B78 Icons
+
+A custom icon set for Home Assistant, drawn from photos of the actual devices in my home. The icons use the `b78:` prefix and work anywhere you can pick an icon: entities, cards, dashboards.
+
+## Install
+
+### HACS
+
+1. HACS → three dots menu → **Custom repositories**
+2. Add `https://github.com/bonello78/b78-icons`, type **Dashboard**
+3. Install **B78 Icons** and reload the browser
+
+### Manual
+
+Copy `b78-icons.js` to `/config/www/` and add it as a dashboard resource:
+
+```yaml
+url: /local/b78-icons.js
+type: module
+```
+
+## Usage
+
+```yaml
+icon: b78:icon-name
+```
+
+The colour follows the entity state like any MDI icon. The full list is below and in the icon picker.
+
+## Icons
+
+<!-- ICONS:START -->
+_No icons yet._
+<!-- ICONS:END -->
+
+## Adding an icon
+
+Icons are single-colour SVGs on a 24×24 grid, one file per icon in `icons/`. The file name becomes the icon name (`icons/boiler.svg` → `b78:boiler`).
+
+From a photo:
+
+```bash
+pip install opencv-python-headless potracer
+python3 tools/photo2svg.py photos/boiler.jpg icons/boiler.svg
+npm run build
+```
+
+`photo2svg.py` crops the subject, centres it with a 1px margin and traces it. If the result looks wrong, try `--threshold 0-255`, `--invert` for a light subject on a dark background, or a higher `--min-area` to drop specks. A PNG with a transparent background gives the cleanest result.
+
+## License
+
+MIT
