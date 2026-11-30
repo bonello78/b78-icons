@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.8
+
+- `b78:foscarini-caboche` redrawn as the wide oval suspension: five rows of glass beads hung on two cables
+
 ## 1.8.7
 
 - `b78:flos-toio` redrawn: car headlight on the thin rod, U-shaped frame with the cable reel, transformer at the foot
