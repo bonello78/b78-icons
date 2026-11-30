@@ -54,6 +54,7 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="icons/outdoor-floodlight.svg" width="32"> | `b78:outdoor-floodlight` | Outdoor LED floodlight on a U bracket |
 | <img src="icons/led-step-light.svg" width="32"> | `b78:led-step-light` | LED strip along an outdoor step |
 | <img src="icons/terrarium-lamp.svg" width="32"> | `b78:terrarium-lamp` | Turtle tank with a gooseneck basking lamp |
+| <img src="icons/bankers-lamp.svg" width="32"> | `b78:bankers-lamp` | Brass banker's lamp with a glass shade |
 <!-- ICONS:END -->
 
 ## Request an icon

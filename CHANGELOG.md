@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- New icon: `b78:bankers-lamp`, the classic brass banker's lamp with a glass shade and pull chain
+
 ## 1.1.1
 
 - `b78:kartell-bourgie` redrawn taller and slimmer, closer to the real lamp
