@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- `b78:kartell-bourgie` redrawn taller and slimmer, closer to the real lamp
+
 ## 1.1.0
 
 - New icon: `b78:kartell-bourgie`, the Kartell Bourgie table lamp
