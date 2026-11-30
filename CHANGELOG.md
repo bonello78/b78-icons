@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.3
+
+- `b78:flos-snoopy`: back to the flatter dome, closer to the real lamp
+
 ## 1.8.2
 
 - `b78:flos-snoopy` redrawn from the real lamp: rounded dome bulging on the left, leaning marble cylinder, cord at the foot
