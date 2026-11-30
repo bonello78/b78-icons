@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.2
+
+- `b78:flos-snoopy` redrawn from the real lamp: rounded dome bulging on the left, leaning marble cylinder, cord at the foot
+
 ## 1.8.1
 
 - `b78:artemide-nesso` redrawn: smooth mushroom cap with the rolled edge and the ring on top, short stem on a round foot
