@@ -30,7 +30,9 @@ The colour follows the entity state like any MDI icon. The full list is below an
 ## Icons
 
 <!-- ICONS:START -->
-_No icons yet._
+| Icon | Name |
+|---|---|
+| <img src="icons/kartell-toobe.svg" width="32"> | `b78:kartell-toobe` |
 <!-- ICONS:END -->
 
 ## Adding an icon
