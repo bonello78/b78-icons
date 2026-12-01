@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.11.0
+
+- New: `b78:spinel-ciao`, side view with the lever sticking out, the brewing niche, the drip tray and the round badge on the side
+
 ## 1.10.0
 
 - New: `b78:cassina-zig-zag`, `b78:fritz-hansen-egg`, `b78:adelta-bubble-chair`, `b78:alessi-9093`
