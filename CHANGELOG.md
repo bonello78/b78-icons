@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.14.0
+
+- New: `b78:kartell-componibili`, three stacked modules with the sliding doors closed, half open and open
+
 ## 1.13.0
 
 - New: `b78:poltronova-ultrafragola`, the lit wavy mirror with its ridge following the waves
