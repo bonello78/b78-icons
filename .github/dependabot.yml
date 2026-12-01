@@ -1,0 +1,15 @@
+# Aggiornamenti automatici delle action dei workflow.
+# B78 Icons non ha dipendenze npm: la build usa solo Node.
+version: 2
+updates:
+  # Una sola PR al mese con tutti gli aggiornamenti. Le action di terzi sono
+  # fissate a uno SHA: Dependabot aggiorna SHA e commento con la versione insieme.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "ci"
