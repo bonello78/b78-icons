@@ -78,6 +78,10 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="docs/icons/kartell-masters.svg" width="32"> | `b78:kartell-masters` | Kartell Masters chair (Starck, Quitllet) |
 | <img src="docs/icons/alessi-juicy-salif.svg" width="32"> | `b78:alessi-juicy-salif` | Alessi Juicy Salif citrus squeezer (Starck) |
 | <img src="docs/icons/bialetti-moka-express.svg" width="32"> | `b78:bialetti-moka-express` | Bialetti Moka Express |
+| <img src="docs/icons/cassina-zig-zag.svg" width="32"> | `b78:cassina-zig-zag` | Cassina Zig-Zag chair by Gerrit Rietveld |
+| <img src="docs/icons/fritz-hansen-egg.svg" width="32"> | `b78:fritz-hansen-egg` | Fritz Hansen Egg chair by Arne Jacobsen |
+| <img src="docs/icons/adelta-bubble-chair.svg" width="32"> | `b78:adelta-bubble-chair` | Bubble Chair by Eero Aarnio |
+| <img src="docs/icons/alessi-9093.svg" width="32"> | `b78:alessi-9093` | Alessi 9093 kettle by Michael Graves |
 <!-- ICONS:END -->
 
 ## Request an icon

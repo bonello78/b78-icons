@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.0
+
+- New: `b78:cassina-zig-zag`, `b78:fritz-hansen-egg`, `b78:adelta-bubble-chair`, `b78:alessi-9093`
+
 ## 1.9.2
 
 - README icon previews are grey, so they show on dark themes too (Marketplace, GitHub dark mode)
