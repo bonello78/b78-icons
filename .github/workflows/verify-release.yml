@@ -1,0 +1,37 @@
+name: Verify release
+
+# The Marketplace installs the b78-icons.js attached to the latest release.
+# This checks that the file is the one committed at the tag and passes the audit,
+# when a release is published and again every week, in case the asset was replaced.
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Compare the release asset with the file at the tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=$(gh release view --json tagName -q .tagName)
+          mkdir -p /tmp/asset
+          gh release download "$TAG" -p b78-icons.js -D /tmp/asset
+          git show "$TAG:b78-icons.js" > /tmp/tagged.js
+          sha256sum /tmp/asset/b78-icons.js /tmp/tagged.js
+          cmp /tmp/asset/b78-icons.js /tmp/tagged.js || (echo "Release asset of $TAG differs from the file committed at the tag" && exit 1)
+      - name: Audit the release asset
+        run: node tools/audit.mjs /tmp/asset/b78-icons.js

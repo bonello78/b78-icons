@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.15.1
+
+- Security: bundle audit in CI and a weekly check that the release asset matches the tagged file. No icon changes
+
 ## 1.15.0
 
 - New: `b78:kartell-bookworm`, the ribbon shelf set out as a spiral with its book brackets

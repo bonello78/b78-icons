@@ -110,6 +110,14 @@ npm run build
 
 `npm run build` writes `b78-icons.js`. `python3 tools/brand.py` (needs `cairosvg`) rebuilds the logo, the showcase and the social preview in `docs/`.
 
+## Security
+
+Home Assistant runs `b78-icons.js` in your browser with your session, like any custom card, so the file is kept checkable:
+
+- CI rebuilds it from the SVGs in `icons/` and fails if the committed file differs.
+- `tools/audit.mjs` fails the build if the bundle contains anything other than icon paths and the registration of the `b78` icon set: no network calls, no code loading, no storage, no access to Home Assistant.
+- A weekly job checks that the file attached to the latest release, which is what the Marketplace installs, is identical to the one committed at its tag and passes the same audit.
+
 ## Trademarks and designs
 
 These are simplified drawings made to recognise a device in Home Assistant. They are not official artwork and the project has no link with any of the manufacturers or designers named here. Product and brand names belong to their owners and are used only to say what each icon shows. If you hold the rights to one of these objects and want its icon changed or removed, open an issue and it will be done.
