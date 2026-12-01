@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.13.0
+
+- New: `b78:poltronova-ultrafragola`, the lit wavy mirror with its ridge following the waves
+
 ## 1.12.0
 
 - New: `b78:chesterfield-club-armchair` and `b78:chesterfield-sofa`, front view with rolled arms, buttoned back and seat cushions

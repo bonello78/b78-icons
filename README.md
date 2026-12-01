@@ -85,6 +85,7 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="docs/icons/spinel-ciao.svg" width="32"> | `b78:spinel-ciao` | Spinel Ciao pod coffee machine |
 | <img src="docs/icons/chesterfield-club-armchair.svg" width="32"> | `b78:chesterfield-club-armchair` | Chesterfield club armchair |
 | <img src="docs/icons/chesterfield-sofa.svg" width="32"> | `b78:chesterfield-sofa` | Chesterfield two-seater sofa |
+| <img src="docs/icons/poltronova-ultrafragola.svg" width="32"> | `b78:poltronova-ultrafragola` | Poltronova Ultrafragola mirror by Ettore Sottsass |
 <!-- ICONS:END -->
 
 ## Request an icon
