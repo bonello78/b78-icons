@@ -87,6 +87,7 @@ If a card has its own `icon:` set, that one wins over the entity icon, so change
 | <img src="docs/icons/chesterfield-sofa.svg" width="32"> | `b78:chesterfield-sofa` | Chesterfield two-seater sofa |
 | <img src="docs/icons/poltronova-ultrafragola.svg" width="32"> | `b78:poltronova-ultrafragola` | Poltronova Ultrafragola mirror by Ettore Sottsass |
 | <img src="docs/icons/kartell-componibili.svg" width="32"> | `b78:kartell-componibili` | Kartell Componibili, three modules |
+| <img src="docs/icons/kartell-bookworm.svg" width="32"> | `b78:kartell-bookworm` | Kartell Bookworm shelf by Ron Arad, spiral layout |
 <!-- ICONS:END -->
 
 ## Request an icon

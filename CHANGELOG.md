@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.15.0
+
+- New: `b78:kartell-bookworm`, the ribbon shelf set out as a spiral with its book brackets
+
 ## 1.14.0
 
 - New: `b78:kartell-componibili`, three stacked modules with the sliding doors closed, half open and open
