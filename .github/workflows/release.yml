@@ -37,3 +37,17 @@ jobs:
           ' CHANGELOG.md > notes.md
           [ -s notes.md ] || echo "B78 Icons $VERSION" > notes.md
           gh release create "$TAG" b78-icons.js --target "$(git rev-parse HEAD)" --title "$VERSION" --notes-file notes.md
+      # A release made with the workflow token does not trigger other workflows,
+      # so the asset is checked here too; Verify release repeats it every week.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify the attached asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$(jq -r .version package.json)"
+          mkdir -p /tmp/asset
+          gh release download "$TAG" -p b78-icons.js -D /tmp/asset --clobber
+          cmp /tmp/asset/b78-icons.js b78-icons.js
+          node tools/audit.mjs /tmp/asset/b78-icons.js

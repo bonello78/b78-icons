@@ -2,10 +2,8 @@ name: Verify release
 
 # The Marketplace installs the b78-icons.js attached to the latest release.
 # This checks that the file is the one committed at the tag and passes the audit,
-# when a release is published and again every week, in case the asset was replaced.
+# every week, in case the asset was replaced after publishing (the release job checks it at creation).
 on:
-  release:
-    types: [published]
   schedule:
     - cron: "17 5 * * 1"
   workflow_dispatch:
