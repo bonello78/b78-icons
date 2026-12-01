@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.12.0
+
+- New: `b78:chesterfield-club-armchair` and `b78:chesterfield-sofa`, front view with rolled arms, buttoned back and seat cushions
+
 ## 1.11.0
 
 - New: `b78:spinel-ciao`, side view with the lever sticking out, the brewing niche, the drip tray and the round badge on the side
