@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.16.0
+
+- New: `b78:reindeer` and `b78:reindeer-outline`, the light-up garden reindeer as a filled silhouette and as an outline
+
 ## 1.15.1
 
 - Security: bundle audit in CI and a weekly check that the release asset matches the tagged file. No icon changes
