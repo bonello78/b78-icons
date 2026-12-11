@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.16.1
+
+- Fix: icons could show as an empty circle when a card was drawn before the set had loaded. The file now redraws the `b78:` icons already on the page, once, right after registering
+- Docs: README section on loading the set with `frontend: extra_module_url`
+
 ## 1.16.0
 
 - New: `b78:reindeer` and `b78:reindeer-outline`, the light-up garden reindeer as a filled silhouette and as an outline

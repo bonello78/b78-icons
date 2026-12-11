@@ -50,6 +50,27 @@ const out = `/* B78 Icons v${pkg.version} - https://github.com/bonello78/b78-ico
   window.customIconsets = window.customIconsets || {};
   window.customIconsets[PREFIX] = getIcon;
 
+  // Cards drawn before this file ran show an empty circle and never ask again.
+  // Look once for the b78: icons already on the page, shadow roots included, and redraw them.
+  const redraw = (root) => {
+    for (const el of root.querySelectorAll("*")) {
+      if (el.localName === "ha-icon" && typeof el.icon === "string" && el.icon.startsWith(PREFIX + ":")) {
+        const drawn = el.shadowRoot && el.shadowRoot.querySelector("ha-svg-icon");
+        if (!drawn || !drawn.path) {
+          const icon = el.icon;
+          el.icon = "";
+          el.icon = icon;
+        }
+      }
+      if (el.shadowRoot) redraw(el.shadowRoot);
+    }
+  };
+  try {
+    if (typeof document !== "undefined") redraw(document);
+  } catch (err) {
+    console.warn("[b78-icons] could not redraw icons already on the page", err);
+  }
+
   console.info(
     "%c B78-ICONS %c v${pkg.version} - " + Object.keys(ICONS).length + " icons ",
     "color:#fff;background:#0b7285;font-weight:700",

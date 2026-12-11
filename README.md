@@ -40,6 +40,22 @@ Or set it on the entity: **Settings → Entities → the entity → Icon**, then
 
 If a card has its own `icon:` set, that one wins over the entity icon, so change it in the card too.
 
+### Loading the set before the dashboards
+
+The file registers the `b78:` prefix as soon as it runs. When a dashboard has many resources they load in parallel, and a card can be drawn before this one is ready. Since 1.16.1 the file looks once for icons already on the page and redraws them, which covers most cases.
+
+If you want the set to be there before any dashboard renders, load it from `configuration.yaml` instead of the dashboard resources:
+
+```yaml
+frontend:
+  extra_module_url:
+    - /local/b78-icons.js?v=1.16.1
+```
+
+Restart Home Assistant after changing it, then remove the `b78-icons.js` resource from **Settings → Dashboards → Resources** so it is not loaded twice. With HACS the file is at `/hacsfiles/b78-icons/b78-icons.js`.
+
+The browser caches the file by its URL. When you update the set, change the number after `?v=` (use the new version) and restart Home Assistant, otherwise the old file may keep being served. Home Assistant only reads this key at startup.
+
 ## Icons
 
 <!-- ICONS:START -->
